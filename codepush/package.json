@@ -3,9 +3,9 @@
   "version": "0.0.1",
   "scripts": {
     "ng": "ng",
-    "start": "ng serve",
-    "build": "ng build",
-    "build-prod": "ng build --prod",
+    "start": "node init && ng serve",
+    "build": "node init && ng build",
+    "build-prod": "node init && ng build --prod",
     "serve-www": "http-server www -o -a localhost -p 1234",
     "lint": "ng lint",
     "android-prod": "ionic cordova run android --prod",

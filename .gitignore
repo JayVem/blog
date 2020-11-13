@@ -1,2 +1,4 @@
 /.project
 /check_dependencies.bat
+config.bat
+node_modules

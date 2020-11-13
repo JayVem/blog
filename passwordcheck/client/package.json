@@ -4,9 +4,9 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "start": "parcel serve src/index.html",
+    "start": "node init && parcel serve src/index.html",
     "prebuild": "shx rm -rf dist/*",
-    "build": "parcel build src/index.html --public-url ."
+    "build": "node init && parcel build src/index.html --public-url ."
   },
   "license": "ISC",
   "devDependencies": {

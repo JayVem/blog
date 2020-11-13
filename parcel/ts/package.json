@@ -4,9 +4,9 @@
   "main": "index.html",
   "private": true,
   "scripts": {
-    "start": "parcel src/index.html",
+    "start": "node init && parcel src/index.html",
     "prebuild": "shx rm -rf dist/*",
-    "build": "parcel build src/index.html --public-url ./"
+    "build": "node init && parcel build src/index.html --public-url ./"
   },
   "devDependencies": {
     "parcel-bundler": "1.12.4",
@@ -15,7 +15,7 @@
     "typescript": "4.0.5"
   },
   "dependencies": {
-    "core-js": "3.6.5",
-    "whatwg-fetch": "3.4.1"
+    "core-js": "3.7.0",
+    "whatwg-fetch": "3.5.0"
   }
 }
