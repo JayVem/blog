@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "prebuild": "shx rm -rf dist/*",
-    "build": "parcel build src/index.html --public-url ./",
+    "build": "node init && parcel build src/index.html --public-url ./",
     "watch": "parcel watch src/index.html --public-url ./"
   },
   "devDependencies": {
@@ -14,12 +14,12 @@
   },
   "dependencies": {
     "classlist-polyfill": "1.2.0",
-    "core-js": "3.6.5",
+    "core-js": "3.7.0",
     "echarts": "4.9.0",
     "event-source-polyfill": "1.0.21",
     "muicss": "0.10.2",
     "uuid": "8.3.1",
-    "whatwg-fetch": "3.4.1"
+    "whatwg-fetch": "3.5.0"
   },
   "browserslist": [
     "> 1%",

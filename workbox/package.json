@@ -3,9 +3,9 @@
   "version": "0.0.1",
   "private": true,
   "scripts": {
-    "start": "ionic-app-scripts serve",
+    "start": "node init && ionic-app-scripts serve",
     "clean": "ionic-app-scripts clean",
-    "build": "ionic-app-scripts build",
+    "build": "node init && ionic-app-scripts build",
     "postbuild": "workbox injectManifest",
     "lint": "ionic-app-scripts lint",
     "open": "http-server www  -o -a localhost -p 1234",

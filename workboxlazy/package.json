@@ -3,9 +3,9 @@
   "version": "0.0.1",
   "private": true,
   "scripts": {
-    "start": "ionic-app-scripts serve",
+    "start": "node init && ionic-app-scripts serve",
     "clean": "ionic-app-scripts clean",
-    "build": "ionic-app-scripts build",
+    "build": "node init && ionic-app-scripts build",
     "lint": "ionic-app-scripts lint",
     "dist": "shx rm -rf www/* && npm run build --prod && node ./cache-busting.js && workbox injectManifest && npm run compress",
     "compress": "bread-compressor www",
